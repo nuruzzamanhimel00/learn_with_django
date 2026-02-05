@@ -24,7 +24,6 @@ ENV/
 .venv
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -35,8 +34,6 @@ ENV/
 Thumbs.db
 
 # Environment variables
-.env
-.env.local
 
 # Coverage reports
 htmlcov/
@@ -45,3 +42,5 @@ htmlcov/
 
 # Pytest
 .pytest_cache/
+config.bat
+node_modules
